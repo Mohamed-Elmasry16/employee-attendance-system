@@ -13,7 +13,7 @@ A lightweight, responsive web application for logging and managing employee atte
 ## Architecture
 
 ```mermaid
-flowchart LR
+flowchart TD
     E[Employee / Admin] --> UI[React + Vite + TypeScript]
     UI --> SB[(Supabase Database)]
 ```
